@@ -33,7 +33,7 @@ namespace NavegacaoTelas.Services
             }
             catch (Exception erro)
             {
-                throw new Exception($"Erro ao cadastrar usuário: {erro.Message}");
+                throw new Exception($"Erro no cadastro do usuário: {erro.Message}");
             }
         }
         public async Task<AuthResponse> LoginAsync(LoginRequest dadosLogin)
