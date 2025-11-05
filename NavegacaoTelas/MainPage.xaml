@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage x:Class="NavegacaoTelas.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Title="Bem Vindo(a)">
+    <Grid Padding="24" RowDefinitions="Auto,*,Auto">
+        <VerticalStackLayout Spacing="16">
+            <Label Text="Minha App"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold"/>
+            <Label Text="Escolha uma opção para continuar"
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout MaximumWidthRequest="300" Grid.Row="1" Spacing="12" VerticalOptions="Center">
+            <Button Text="Entrar" Clicked="OnEntrarClicked"/>
+            <Button Text="Cadastrar" Clicked="OnCadastrarClicked"/>
+        </VerticalStackLayout>
+
+        <!-- Rodapé para um toque estético -->
+        <Label Grid.Row="2" Text="© 2025"
+               FontSize="12" HorizontalOptions="Center" Opacity="0.6"/>
+    </Grid>
+</ContentPage>
